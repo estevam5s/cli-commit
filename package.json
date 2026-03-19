@@ -1,0 +1,80 @@
+{
+  "name": "ltd-cli-commit",
+  "version": "1.0.11",
+  "description": "Professional CLI tool for conventional commits with Husky integration",
+  "keywords": [
+    "git",
+    "commit",
+    "conventional-commits",
+    "cli",
+    "husky",
+    "commitlint",
+    "developer-tools"
+  ],
+  "author": {
+    "name": "LTD - Laboratório de Transformação Digital",
+    "url": "https://ltdestacio.com.br"
+  },
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "type": "module",
+  "bin": {
+    "ltd-cc": "./bin/cli-commit.js",
+    "ltd-commit": "./bin/cli-commit.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "enquirer": "^2.4.1",
+    "execa": "^9.5.2",
+    "ora": "^8.1.1",
+    "which": "^5.0.0",
+    "semver": "^7.7.1",
+    "typescript": "^5.7.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/semver": "^7.5.8",
+    "@types/which": "^3.0.4",
+    "vitest": "^2.1.8",
+    "@vitest/coverage-v8": "^2.1.8",
+    "eslint": "^9.18.0",
+    "@typescript-eslint/eslint-plugin": "^8.20.0",
+    "@typescript-eslint/parser": "^8.20.0",
+    "@eslint/js": "^9.18.0",
+    "prettier": "^3.4.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/cli-commit"
+  },
+  "bugs": {
+    "url": "https://github.com/estevam5s/cli-commit/issues"
+  },
+  "homepage": "https://github.com/estevam5s/cli-commit#readme",
+  "files": [
+    "dist",
+    "bin",
+    "src",
+    "tsconfig.json",
+    "README.md",
+    "package.json"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
