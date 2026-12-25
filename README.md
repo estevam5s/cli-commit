@@ -1,15 +1,73 @@
-# 🔧 CLI Commit - Professional Conventional Commits Tool
-
 <div align="center">
 
-[![npm version](https://img.shields.io/npm/v/cli-commit?style=for-the-badge)](https://www.npmjs.com/package/cli-commit)
-[![License](https://img.shields.io/npm/l/cli-commit?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node.js-18+-green?style=for-the-badge)](https://nodejs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge)](https://www.typescriptlang.org/)
+<img src="docs/marca/logo.svg" alt="Logo: LTD CLI Commit" width="120" />
 
-**Professional CLI tool for creating conventional commits with Husky integration**
+# LTD CLI Commit: commits no padrão, sem decorar regras
+
+**Perguntas no terminal que viram uma mensagem no padrão Conventional Commits.**
+
+Linha de comando em TypeScript, criada no LTD (Laboratório de Transformação Digital, Estácio Florianópolis): guia a escolha de tipo, escopo e mensagem, valida o texto e se integra ao Husky. O manual abaixo está em inglês, como no npm.
+
+🔗 **npm:** [www.npmjs.com/package/ltd-cli-commit](https://www.npmjs.com/package/ltd-cli-commit) · **LTD:** [ltdestacio.com.br](https://ltdestacio.com.br)
+
+> 🤝 **Vai continuar o projeto (você ou outro agente/dev)?** O pacote no npm chama-se `ltd-cli-commit` e instala os comandos `ltd-cc` e `ltd-commit`.
+
+<br/>
+
+![Node.js 18+](https://img.shields.io/badge/Node.js_18%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![npm_ltd-cli-commit](https://img.shields.io/badge/npm_ltd--cli--commit-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Husky](https://img.shields.io/badge/Husky-000000?style=for-the-badge&logo=git&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a_MIT-20242C?style=for-the-badge&logoColor=white)
 
 </div>
+
+---
+
+## 📑 Sumário
+
+1. [O que é](#-o-que-é)
+2. [É um SaaS ou Micro-SaaS?](#-é-um-saas-ou-micro-saas)
+3. [Visão geral em números](#-visão-geral-em-números)
+4. [Features](#-features)
+5. [Installation](#-installation)
+6. [Quick Start](#-quick-start)
+7. [Commit Types](#-commit-types)
+8. [Commands](#-commands)
+9. [Output Examples](#-output-examples)
+10. [Integration](#-integration)
+11. [Project Structure](#-project-structure)
+12. [Testing](#-testing)
+13. [Contributing](#-contributing)
+14. [Author](#-author)
+15. [Acknowledgments](#-acknowledgments)
+16. [Perguntas frequentes](#-perguntas-frequentes)
+17. [Licença](#-licença)
+
+---
+
+## 🎯 O que é
+
+CLI para criar commits no padrão Conventional Commits, com escolha guiada de tipo, escopo e mensagem, validação e integração com o Husky. TypeScript e testes com Vitest. Publicada no npm como ltd-cli-commit.
+
+---
+
+## 🏷 É um SaaS ou Micro-SaaS?
+
+Ferramenta de código aberto. Não é um serviço.
+
+---
+
+## 📊 Visão geral em números
+
+| Item | Quantidade |
+|---|---|
+| Arquivos no repositório | 17 |
+| Linhas de código | 1.769 |
+| Linguagens principais | TypeScript, JavaScript |
+
+Contagem de 25/12/2026, sem dependências nem arquivos gerados pela instalação.
 
 ---
 
@@ -86,7 +144,7 @@ cli-commit commit -t feat -m "major update" --all
 | `fix`   | A bug fix                             | 🐛    |
 | `docs`  | Documentation only changes            | 📝    |
 | `style` | Code style changes (formatting)       | 💄    |
-| `refactor` | Code refactoring                   | ♻️    |
+| `refactor` | Code refactoring                   | ♻    |
 | `perf`  | Performance improvements              | ⚡    |
 | `test`  | Adding or updating tests              | 🧪    |
 | `build` | Build system or dependency changes    | 📦    |
@@ -315,12 +373,6 @@ npm run test -- --watch
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
 ## 👥 Author
 
 **LTD - Laboratório de Transformação Digital**
@@ -339,10 +391,24 @@ This project is licensed under the MIT License.
 
 ---
 
+## ❓ Perguntas frequentes
+
+**Ele envia o commit para o GitHub?**
+Não. Ele cria o commit local; o `git push` continua com você.
+
+**Funciona sem o Husky?**
+Sim. O Husky só acrescenta a conferência automática.
+
+---
+
+## 📄 Licença
+
+MIT, conforme o `package.json`.
+
+---
+
 <div align="center">
 
-**Made with ❤️ by LTD - Laboratório de Transformação Digital**
-
-**Estácio - Campus Florianópolis**
+Feito por [Estevam Souza](https://www.estevamsouza.com.br)
 
 </div>
